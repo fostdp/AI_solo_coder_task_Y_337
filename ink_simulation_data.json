@@ -1,0 +1,163 @@
+{
+  "ink_types": [
+    {
+      "id": 1,
+      "name": "松烟墨",
+      "description": "松脂燃烧取烟，质细色淡",
+      "min_size": 0.02,
+      "max_size": 0.08,
+      "quality": "上品"
+    },
+    {
+      "id": 2,
+      "name": "油烟墨",
+      "description": "桐油燃烧取烟，质重色浓",
+      "min_size": 0.08,
+      "max_size": 0.15,
+      "quality": "中品"
+    },
+    {
+      "id": 3,
+      "name": "漆烟墨",
+      "description": "漆油合烧，质密光亮",
+      "min_size": 0.05,
+      "max_size": 0.12,
+      "quality": "精品"
+    },
+    {
+      "id": 4,
+      "name": "全烟墨",
+      "description": "合烟为上，颗粒均匀",
+      "min_size": 0.05,
+      "max_size": 0.1,
+      "quality": "极品"
+    }
+  ],
+  "craft_records": [
+    {
+      "flame_size": 50,
+      "hood_height": 150,
+      "temperature": 800,
+      "id": 1780230069945,
+      "created_at": "2026-05-31T12:21:09.945Z"
+    }
+  ],
+  "snapshots": [
+    {
+      "soot_yield": 8.5,
+      "avg_particle_size": 0.08,
+      "combustion_rate": 8.5,
+      "flame_size": 60,
+      "temperature": 800,
+      "particle_count": 0,
+      "collected_soot": 120.5,
+      "escaped_soot": 0,
+      "efficiency": 88.5,
+      "hood_height": 150,
+      "size_distribution": [
+        {
+          "label": "0-5?m",
+          "ratio": 45,
+          "mass": 0.015,
+          "count": 45
+        },
+        {
+          "label": "5-10?m",
+          "ratio": 35,
+          "mass": 0.028,
+          "count": 35
+        },
+        {
+          "label": "10-15?m",
+          "ratio": 15,
+          "mass": 0.022,
+          "count": 15
+        },
+        {
+          "label": "15-20?m",
+          "ratio": 3,
+          "mass": 0.008,
+          "count": 3
+        },
+        {
+          "label": "20-30?m",
+          "ratio": 2,
+          "mass": 0.008,
+          "count": 2
+        },
+        {
+          "label": "30?m+",
+          "ratio": 0,
+          "mass": 0,
+          "count": 0
+        }
+      ],
+      "active_particle_count": 0,
+      "collected_particle_count": 0,
+      "ink_type": "漆烟墨",
+      "ink_quality": "精品",
+      "quality_score": 100,
+      "id": 1780229961595,
+      "created_at": "2026-05-31T12:19:21.595Z"
+    },
+    {
+      "process_param_id": 1780230069945,
+      "soot_yield": 8.68,
+      "avg_particle_size": 0.1884,
+      "combustion_rate": 8.68,
+      "flame_size": 50,
+      "temperature": 800,
+      "particle_count": 13836,
+      "collected_soot": 228.22,
+      "escaped_soot": 0,
+      "efficiency": 80,
+      "hood_height": 150,
+      "size_distribution": [
+        {
+          "label": "0-5μm",
+          "count": 145,
+          "mass": 0.5074,
+          "ratio": 1
+        },
+        {
+          "label": "5-10μm",
+          "count": 1236,
+          "mass": 10.0854,
+          "ratio": 8.9
+        },
+        {
+          "label": "10-15μm",
+          "count": 4088,
+          "mass": 52.4247,
+          "ratio": 29.5
+        },
+        {
+          "label": "15-20μm",
+          "count": 5018,
+          "mass": 87.2319,
+          "ratio": 36.3
+        },
+        {
+          "label": "20-30μm",
+          "count": 3243,
+          "mass": 74.7566,
+          "ratio": 23.4
+        },
+        {
+          "label": "30μm+",
+          "count": 106,
+          "mass": 3.3779,
+          "ratio": 0.8
+        }
+      ],
+      "active_particle_count": 10,
+      "collected_particle_count": 13826,
+      "ink_type": "未知墨品",
+      "ink_quality": "待鉴定",
+      "quality_score": 98.5,
+      "id": 1780230121210,
+      "created_at": "2026-05-31T12:22:01.210Z"
+    }
+  ],
+  "analysis_results": []
+}

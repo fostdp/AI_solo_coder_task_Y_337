@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>文房制墨 · 桐油烟炱收集模拟</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏮 文房制墨 · 桐油烟炱收集模拟</h1>
+            <p class="subtitle">燃灯取烟，凝烟为墨 — 还原古代桐油制墨核心工艺</p>
+        </header>
+
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="canvas-container">
+                    <canvas id="simulationCanvas" width="600" height="700"></canvas>
+                </div>
+
+                <div class="control-panel">
+                    <div class="control-group">
+                        <h3>🔥 灯火调控</h3>
+                        <div class="slider-container">
+                            <label>灯焰大小: <span id="flameValue">50</span>%</label>
+                            <input type="range" id="flameSize" min="10" max="100" value="50">
+                        </div>
+                        <div class="slider-container">
+                            <label>燃烧温度: <span id="tempValue">800</span>°C</label>
+                            <input type="range" id="temperature" min="400" max="1200" value="800">
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <h3>📦 收烟罩调控</h3>
+                        <div class="slider-container">
+                            <label>罩体高度: <span id="hoodValue">150</span>px</label>
+                            <input type="range" id="hoodHeight" min="80" max="300" value="150">
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button id="startBtn" class="btn primary">▶ 点灯</button>
+                        <button id="pauseBtn" class="btn secondary">⏸ 暂熄</button>
+                        <button id="resetBtn" class="btn warning">🔄 重置</button>
+                        <button id="saveBtn" class="btn success">💾 存录快照</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="control-group">
+                    <h3>📊 工艺实况</h3>
+                    <div class="data-display">
+                        <div class="data-item">
+                            <span class="label">烟炱产量:</span>
+                            <span class="value" id="sootYield">0.00</span> mg/s
+                        </div>
+                        <div class="data-item">
+                            <span class="label">平均粒度:</span>
+                            <span class="value" id="particleSize">0.00</span> μm
+                        </div>
+                        <div class="data-item">
+                            <span class="label">颗粒数量:</span>
+                            <span class="value" id="particleCount">0</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="label">捕集效率:</span>
+                            <span class="value" id="efficiency">0.00</span>%
+                        </div>
+                        <div class="data-item total">
+                            <span class="label">已收烟炱:</span>
+                            <span class="value" id="collectedSoot">0.00</span> mg
+                        </div>
+                        <div class="data-item escaped">
+                            <span class="label">逃逸烟炱:</span>
+                            <span class="value" id="escapedSoot">0.00</span> mg
+                        </div>
+                        <div class="data-item">
+                            <span class="label">墨品鉴定:</span>
+                            <span class="value" id="inkType">-</span>
+                        </div>
+                        <div class="data-item">
+                            <span class="label">品质评分:</span>
+                            <span class="value" id="qualityScore">-</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h3>📈 烟炱产量曲线</h3>
+                    <div class="chart-container">
+                        <canvas id="yieldChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h3>📊 效率与质量趋势</h3>
+                    <div class="chart-container">
+                        <canvas id="trendChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <h3>📜 工艺快照录</h3>
+                    <div class="snapshot-list" id="snapshotList">
+                        <p class="empty">暂无快照记录</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <div class="info-card">
+                <h4>🔬 燃灯取烟</h4>
+                <p>桐油燃灯，火候不同则烟炱各异。灯焰愈大，烟炱愈丰而粒度渐粗；温度偏移最佳值，则烟质受损。</p>
+            </div>
+            <div class="info-card">
+                <h4>💨 罩收凝烟</h4>
+                <p>收烟罩高矮决定烟炱去向。罩体过低则火逼烟焦，罩体过高则烟炱飘散，唯取适中方能凝烟如漆。</p>
+            </div>
+            <div class="info-card">
+                <h4>🎯 粒度定品</h4>
+                <p>烟炱粒度决定墨品等级。细烟入松烟，粗烟入油烟。灯焰大小直接影响粒度分布，为品质分析之要。</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="simulation.js?v=4"></script>
+</body>
+</html>
